@@ -1,1 +1,3 @@
-Welcome to the IAISMarketing wiki!
+Welcome to the IAIS Marketing Committee...
+
+Not sure where all of these things are showing up
